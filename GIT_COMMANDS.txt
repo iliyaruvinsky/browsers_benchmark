@@ -1,0 +1,19 @@
+=== פקודות Git להעלאה ל-GitHub ===
+
+הרץ את הפקודות הבאות בתיקייה:
+C:\Users\iliya\Downloads\MACCABI_BROWSERS_BENCHMARK
+
+1. git init
+
+2. git remote add origin https://github.com/iliyaruvinsky/browsers_benchmark.git
+
+3. git add .
+
+4. git commit -m "Initial commit: Browser AI Evaluation Report"
+
+5. git branch -M main
+
+6. git push -u origin main
+
+או הרץ את הקובץ: deploy.bat
+
